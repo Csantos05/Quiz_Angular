@@ -1,0 +1,56 @@
+{
+  "title":"Super-Herói ou Vilão ?",
+  "questions":[
+    {
+      "id":1,
+      "question": "Que super poder você gostaria de ter ?",
+      "options":[
+        {"id": 1, "name":"Soltar Raios-Lasers", "alias":"A"},       
+        {"id": 2, "name":"Explodir coisas", "alias":"A"},
+        {"id": 3, "name":"Ficar invisível", "alias":"B"},
+        {"id": 4, "name":"Voar", "alias":"B"}
+        
+      ]
+    },
+    {
+      "id":2,
+      "question": "Quem você salvaria primeiro ?",
+      "options":[
+        {"id": 1, "name":"Crianças", "alias":"A"},
+        {"id": 2, "name":"Idosos", "alias":"A"},
+        {"id": 3, "name":"Gestantes", "alias":"B"},
+        {"id": 4, "name":"Não saberia escolher", "alias":"B"}
+      ]
+    },
+    {
+      "id":3,
+      "question": "Qual a sua maior preocupação ao enfretar outro super ser ?",
+      "options":[
+        {"id": 1, "name":"Não ferir pessoas ou animais", "alias":"B"},
+        {"id": 2, "name":"Destruir o inimigo", "alias":"A"},
+        {"id": 3, "name":"Não sujar meu traje", "alias":"A"},
+        {"id": 4, "name":"Não deixar de salvar ninguém", "alias":"B"}
+      ]
+    },
+    {
+      "id":4,
+      "question": "Qual o seu maior objetivo ?",
+      "options":[
+        {"id": 1, "name":"Ficar rico", "alias":"A"},
+        {"id": 2, "name":"Salvar a cidade", "alias":"B"}
+      ]
+    },
+    {
+      "id":5,
+      "question": "Qual o seu apelido de Super-Herói ?",
+      "options":[
+        {"id": 1, "name":"O Terrivel", "alias":"A"},
+        {"id": 2, "name":"Amigo da vizinhança", "alias":"B"}
+      ]
+    }
+  ],
+  "results":{
+    "A": "Você seria um Super Vilão!",
+    "B": "Você seria um Super-Herói!"
+  }
+}
